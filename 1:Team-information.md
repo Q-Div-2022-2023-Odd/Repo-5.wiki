@@ -1,27 +1,7 @@
-TEAM-05
-Name:K.Meghashree
-Roll no :1722
-Srn no : 01fe22bee073
-Github username :KMeghashree
-
-Name:kavya.u.shintri
-Roll no :1711 
-Srn no :01fe22bee062
-Github username : Kavya shintri
-
-Name:Sayed Ahmad Khadri
-Roll no : 1748 
-Srn no :01fe22bee083
-Github username: sayed203
-
-Name : Rashmi b Budnaik
-Roll no : 1757 
-Srn no : 01fe22bee046
-Github name :Rashmi B Budnaik
-
-Name:Sneha
-Roll no:1752
-Srn no:01fe22bec250
-Github name:snehamore1
- 
-
+|sl no|Name|Roll no|SRN Number|Github username|
+|------|-----|-----|--------------|---------|
+|1|K Meghashree|1722|01fe22bee073|KMeghashree|
+|2|Kavya U Shintri|1711|01fe22bee062|Kavya shintri|
+|3|Sayed Ahmad Peer Khadri|1748|01fe22bee083|sayed203|
+|4|Rashmi B Budnaik|1757|01fe22bee046|Rashmi B Budnaik|
+|5|Sneha|1752|01fe22bec250|snehamore1|
