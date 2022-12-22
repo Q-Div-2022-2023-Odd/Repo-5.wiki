@@ -11,7 +11,7 @@
 
 ### Problem defintion
 
-## Design a nuts and bolts sorter that is automatic ,portable,light weight and consumes less power ,it should also have generator,and the damaged parts should be replaced . 
+ Design a nuts and bolts sorter that is automatic ,portable,light weight and consumes less power ,it should also have generator,and the damaged parts should be replaced . 
 
 # 3.2 Identified constraints 
 
@@ -25,7 +25,7 @@
 
 ### Problem defintion
 
-## Design a 2 cubic feet machine within budget of 4000 rs and that is supplied with dc motor .Time of preparation is 3 weeks and the minimum holding capacity of the machine is 0.5kg 
+ Design a 2 cubic feet machine within budget of 4000 rs and that is supplied with dc motor .Time of preparation is 3 weeks and the minimum holding capacity of the machine is 0.5kg 
 
 # 3.3 Identified functions
 
@@ -39,7 +39,7 @@
 
 ### Problem definition
 
-## Design a machine that separates nuts and bolts ,it should give indication after separation and have cooling system facility and it should have less breakdown and high accuracy.
+ Design a machine that separates nuts and bolts ,it should give indication after separation and have cooling system facility and it should have less breakdown and high accuracy.
 
 
 
