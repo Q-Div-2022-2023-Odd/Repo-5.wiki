@@ -16,4 +16,14 @@
 
 ![image](https://user-images.githubusercontent.com/119642912/209294923-eed969d6-eadd-48c5-830d-363ff481f1bb.png)
 
+## Product architecture 
+# Function clustering 
+![image](https://user-images.githubusercontent.com/119642912/209304196-fb44eee0-4e4e-4008-a5e1-fbf3ac916d9b.png)
+
+## Subsystems
+|sl no|subsysytem|
+|-----|----------|
+|1|moving unit|
+|2|sorting unit|
+|3|indication|
 
