@@ -26,7 +26,7 @@
 |5|Speed of motor|knob setter|Digital control|Manual control|
 |6|turnon/off|push button|toggle switch|rotary switch|
 |7|caster frame joining|Screws|Welding|
-|8|Motor |DC motor|servo|
+|8|Motor |DC motor|servo motor|
 
 
 ## GENERATED CONCEPTS
