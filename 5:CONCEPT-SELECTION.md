@@ -15,4 +15,11 @@
 
 
 ![image](https://user-images.githubusercontent.com/119642912/209294923-eed969d6-eadd-48c5-830d-363ff481f1bb.png)
+|Design  no|Objective|Score Alloted|Justification for the score|
+|----------|---------|-------------|---------------------------|
+|  |safety|datum|                      |
+|ease of use|datum|                  |
+|Portability|Datum|         |
+|Use of standard parts|Datum|          |
+|cost|
 
