@@ -17,16 +17,20 @@
 ![WhatsApp Image 2022-12-22 at 10 01 40 PM](https://user-images.githubusercontent.com/119419153/209258387-e473ac34-270f-453d-8490-b589b01bb968.jpeg)
  
 ## MORPHOLOGICAL CHART
-|SL NO|SUBFUNCTIONS|MEANS 1|MEANS 2|MEANS 3|
-|-----|-----------|--------|-------|--------|
-|1|Movement of nuts and bolts|conveyer belt|metal sheet|
-|2|power supply|Battery|Electricity|Generator|
-|3|connections|wires|
-|4|Indication|Display|Beep sound|
-|5|Speed of motor|knob setter|Digital control|Manual control|
-|6|turnon/off|push button|toggle switch|rotary switch|
-|7|caster frame joining|Screws|Welding|
-|8|Motor |DC motor|servo motor|
+
+|sl no|Subfunctions|Means 1|Means 2|Means 3| 
+|-----|------------|-------|-------|-------|
+|1|movements of nuts and bolts|conveyer belt|metal sheet|pvp pipes|--|  
+|2|indication|beep sound|LED|display|  
+|3|vary the speed|knob setter|digital control|manual cotrol|  
+|4|turn on /off | push button|toggle switch|rotatory switch|  
+|5|separation of nuts and bolts|IR sensor|different sized holes in metal sheet|    
+|6|release the nuts through|rotating panel|through the holes|sliding plate|  
+ 
+
+<!--EndFragment-->
+</body>
+</html>
 
 
 ## GENERATED CONCEPTS
@@ -34,8 +38,4 @@
 |------------|-------|----------|--------|
 |Movement of nuts|conveyer belt|metal sheet|metal sheet|
 |power supply|electricity|battery|electricity|
-|indication|display|beep sound|beep sound|
-|speed of motor|knob setter|knob setter|digital controller|
-|turn on/off|switch button|push button|push button|
-|caster frame joining|welding|welding|welding|
-|motor|servo and dc motor|dc motor|dc motor|
+|indication|display|beep s<html>
