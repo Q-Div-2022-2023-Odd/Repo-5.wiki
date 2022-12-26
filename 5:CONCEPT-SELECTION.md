@@ -17,7 +17,8 @@
 ##            SELECTED DESIGN
 
 
-![image](https://user-images.githubusercontent.com/119642912/209294923-eed969d6-eadd-48c5-830d-363ff481f1bb.png)
+![image](https://user-images.githubusercontent.com/119642912/209571540-85c7f444-0a29-4000-be12-f4a477393c1b.png)
+
 
 ## Product architecture 
 # Function clustering 
