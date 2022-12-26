@@ -29,5 +29,16 @@
  
 
 Generated concepts
+
+
 K.Meghashree
+
 ![image](https://user-images.githubusercontent.com/119642912/209569757-154ec3bc-35d2-4a1f-b0ce-95bdfbaa0b0b.png)
+
+
+Sayed ahmad peer khadri
+
+![image](https://user-images.githubusercontent.com/119642912/209569866-a08160d4-cd8d-4ed2-a7df-9749842f3ccf.png)
+
+
+
