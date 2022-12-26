@@ -28,14 +28,6 @@
 |6|release the nuts through|rotating panel|through the holes|sliding plate|  
  
 
-<!--EndFragment-->
-</body>
-</html>
-
-
-## GENERATED CONCEPTS
-|SUBFUNCTION|CONCEPT 1|CONCEPT 2|CONCEPT 3|
-|------------|-------|----------|--------|
-|Movement of nuts|conveyer belt|metal sheet|metal sheet|
-|power supply|electricity|battery|electricity|
-|indication|display|beep s<html>
+Generated concepts
+K.Meghashree
+![image](https://user-images.githubusercontent.com/119642912/209569757-154ec3bc-35d2-4a1f-b0ce-95bdfbaa0b0b.png)
