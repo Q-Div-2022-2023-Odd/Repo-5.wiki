@@ -28,24 +28,35 @@
 |6|release the nuts through|rotating panel|through the holes|sliding plate|  
  
 
-Generated concepts
+## Generated concepts
+|Subfunctions|Concept 1|Concept 2|Concept 3|Concept 4|
+|------------|---------|---------|---------|---------|
+|movements of nuts and bolts|conveyer belt|metal sheets|metal sheets|pvp pipes|
+|indication|LED|beep sound|display|beep sound|
+|vary the speed|knob setter|knob setter|digital controller|knob setter|
+|turn on /off|switch buttons|push botton|rotatory switch|rotatory switch|
+|separation of nuts and bolts|IR sensor|different sized holes|different sized holes|  
+|release the nuts through|rotatory panel|through holes|through holes|sliding plate|
 
 
+
+# Design 1
 K.Meghashree
 
 ![image](https://user-images.githubusercontent.com/119642912/209569757-154ec3bc-35d2-4a1f-b0ce-95bdfbaa0b0b.png)
 
-
+# Design 2
 Sayed ahmad peer khadri
 
 ![image](https://user-images.githubusercontent.com/119642912/209569866-a08160d4-cd8d-4ed2-a7df-9749842f3ccf.png)
 
-
+# Design 3
 Sneha more
 
 
 ![image](https://user-images.githubusercontent.com/119642912/209570058-31d9f6b5-1828-4510-93d4-e9c411c7859f.png)
 
+# Design 4
 Kavya shintri 
 
 
