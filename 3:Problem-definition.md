@@ -1,4 +1,6 @@
-# 3.1 Identified clients objectives
+## Need statement
+  SC hardware industry needs an automatic nuts,bolts and drill bits sorter depending on dimension ,weight etc..
+#  Identified clients objectives
 
 |Sl no|objectives|
 |-----|----------|
@@ -12,7 +14,7 @@
 
  Design a nuts and bolts sorter that is automatic ,portable,light weight and consumes less power. 
 
-# 3.2 Identified constraints 
+#  Identified constraints 
 
 |sl no|constraints|
 |-----|-----------|
@@ -26,7 +28,7 @@
 
  Design a 2 cubic feet machine within budget of 4000 rs and that is supplied with dc motor .Time of preparation is 3 weeks and the minimum holding capacity of the machine is 1kg
 
-# 3.3 Identified functions
+#  Identified functions
 
 |sl no|Functions|
 |-----|---------|
