@@ -15,11 +15,19 @@ The project that we are to do is nuts and bolts sorter. This is a machine that i
  ##  MECHANISM:
   When the nuts are poured into the machine ,they reach the sorting unit  through conveyer belt. One end of the conveyer belt is connected to the servo motor and IR sensor, which helps in the sensing of the nuts and bolts . It is also supported with the panel where we can change the settings . The nuts and bolts travel through the conveyer belt and reaches the sorting unit . This is detected by IR sensor and the nuts  get separated .The completion of sorting is indicated.
             
-# Reference links
+# References
  
-https://youtu.be/mnoKHHNhiiQ   
-https://youtu.be/PlOsgHEg4h8  
-https://youtu.be/zzeh54VZvSw  
-https://www.instructables.com/Automatic-Screw-Sorter/  
-https://youtu.be/Jx78N6Wz-50  
+1 . https://youtu.be/mnoKHHNhiiQ 
+
+  
+2 .https://youtu.be/PlOsgHEg4h8  
+
+
+3 .https://youtu.be/zzeh54VZvSw 
+
+ 
+4 .https://www.instructables.com/Automatic-Screw-Sorter/  
+
+
+5 .https://youtu.be/Jx78N6Wz-50  
 
