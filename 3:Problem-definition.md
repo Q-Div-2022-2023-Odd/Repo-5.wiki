@@ -44,7 +44,7 @@
 
  Design a 2 cubic feet machine within budget of 4000 rs and that is supplied with dc motor .Time of preparation is 3 weeks and the minimum holding capacity of the machine is 1kg
 
-# 3.4 Identified functions 1.3
+# 3.4 Identified functions 
 
 |sl no|Functions|
 |-----|---------|
@@ -54,7 +54,7 @@
 |4|separate nuts and bolts of different sizes|
 |5|less breakdown|
 
-### Problem definition
+### Problem definition 1.3
 
  Design a machine that separates nuts and bolts ,it should give indication after separation and separate the nuts and bolts of different sizes .It should display the number of nuts and bolts separated and have less breakdown.
 
