@@ -38,29 +38,33 @@
 |separation of nuts and bolts|IR sensor|different sized holes|different sized holes|  
 |release the nuts through|rotatory panel|through holes|through holes|sliding plate|
 
-
-
 # Design 1
-K.Meghashree
-
-![image](https://user-images.githubusercontent.com/119642912/209569757-154ec3bc-35d2-4a1f-b0ce-95bdfbaa0b0b.png)
-
-# Design 2
-Sayed ahmad peer khadri
-
-![image](https://user-images.githubusercontent.com/119642912/209569866-a08160d4-cd8d-4ed2-a7df-9749842f3ccf.png)
-
-# Design 3
 Sneha more
 
 
 ![image](https://user-images.githubusercontent.com/119642912/209570058-31d9f6b5-1828-4510-93d4-e9c411c7859f.png)
 
-# Design 4
+
+# Design 2
 Kavya shintri 
 
 
 ![image](https://user-images.githubusercontent.com/119642912/209570121-3d9acf3c-cb5d-4672-9c55-3f795858f023.png)
+
+
+# Design 3
+K.Meghashree
+
+![image](https://user-images.githubusercontent.com/119642912/209569757-154ec3bc-35d2-4a1f-b0ce-95bdfbaa0b0b.png)
+
+
+
+# Design 4
+Sayed ahmad peer khadri
+
+![image](https://user-images.githubusercontent.com/119642912/209569866-a08160d4-cd8d-4ed2-a7df-9749842f3ccf.png)
+
+
 
 
 
