@@ -1,6 +1,22 @@
 ## Need statement
   SC hardware industry needs an automatic nuts,bolts and drill bits sorter depending on dimension ,weight etc..
-#  Identified clients objectives
+## 3.1 Question and answer
+|sl no|questions|answers|objectives|functions|constraints|
+|-----|---------|-------|----------|---------|-----------|
+|1|what type of machine do u need|automatic|yes|--- |---- |     
+|2|should the machine be portable or not|portable|yes|---|---|  
+|3|what should be the weight of machine|6kg|---|---|yes|  
+|4|what should be the size of machine|2ft*2ft*2ft|--|---|yes|  
+|5|what should be the budget|4000rs|---|---|yes|  
+|6|what all do u need to sort|nuts and bolts|yes|----|----|  
+|7|what is the source of power|electricity,battery|yes|---|----|  
+|8|What is size of nuts to be separated|It should separate nuts and bolts of different sizes|yes|---|---|  
+|9|What should be the weight capacity of the material to be sorted|Maximum of 1KG|---|---|yes|  
+|10|How many days of time should it take for the design of the product|5 Weeks|---|---|yes|  
+|11|do u need any indication|Yes it should automatically stop after a beep|---|yes|----|  
+|12|do u need any display|display the number of nuts and bolts sorted|----|yes|----|  
+
+# 3.2 Identified clients objectives
 
 |Sl no|objectives|
 |-----|----------|
@@ -14,7 +30,7 @@
 
  Design a nuts and bolts sorter that is automatic ,portable,light weight and consumes less power. 
 
-#  Identified constraints 
+#3.3 Identified constraints 
 
 |sl no|constraints|
 |-----|-----------|
@@ -28,7 +44,7 @@
 
  Design a 2 cubic feet machine within budget of 4000 rs and that is supplied with dc motor .Time of preparation is 3 weeks and the minimum holding capacity of the machine is 1kg
 
-#  Identified functions
+#3.4 Identified functions
 
 |sl no|Functions|
 |-----|---------|
