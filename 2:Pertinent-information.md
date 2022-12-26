@@ -17,3 +17,9 @@ The project that we are to do is nuts and bolts sorter. This is a machine that i
             
 # Reference links
  
+https://youtu.be/mnoKHHNhiiQ   
+https://youtu.be/PlOsgHEg4h8  
+https://youtu.be/zzeh54VZvSw  
+https://www.instructables.com/Automatic-Screw-Sorter/  
+https://youtu.be/Jx78N6Wz-50  
+
