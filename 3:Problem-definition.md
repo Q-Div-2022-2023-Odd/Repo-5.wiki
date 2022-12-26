@@ -26,11 +26,11 @@
 |4|less power consumption|
 
 
-### Problem defintion
+### Problem defintion 1.1
 
  Design a nuts and bolts sorter that is automatic ,portable,light weight and consumes less power. 
 
-#3.3 Identified constraints 
+# 3.3 Identified constraints 
 
 |sl no|constraints|
 |-----|-----------|
@@ -40,11 +40,11 @@
 |4|Time of preparation -3 weeks|
 |5|capacity -maximum 1 kg|
 
-### Problem defintion
+### Problem defintion 1.2
 
  Design a 2 cubic feet machine within budget of 4000 rs and that is supplied with dc motor .Time of preparation is 3 weeks and the minimum holding capacity of the machine is 1kg
 
-#3.4 Identified functions
+# 3.4 Identified functions 1.3
 
 |sl no|Functions|
 |-----|---------|
