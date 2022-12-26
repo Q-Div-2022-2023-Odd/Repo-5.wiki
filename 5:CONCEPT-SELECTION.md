@@ -14,6 +14,19 @@
 |score(-)|-----|20|0|----|
 |total|-----|40|29|0|
 
+## Justification for scores given
+
+|objectives|score alloted|justification for score alloted|
+|----------|-------------|-------------------------------|
+|low cost|3|the price comes around a average cost|
+|installation|1|installation is done only one time|
+|safety|10|as it is a machine safety will be our top priority|
+|ease of use|4|as it is automatic it can be used by knowledge|
+|maintenance|5|it requires proper maintenance|
+|space|2|space doesnot required more|
+|less weight|7|maintaining the low weight of machine is important|
+|speed|9|as it is automatic machine speed will be high|
+
 ##            SELECTED DESIGN
 
 
@@ -21,13 +34,23 @@
 
 
 ## Product architecture 
+
 # Function clustering 
-![image](https://user-images.githubusercontent.com/119642912/209304196-fb44eee0-4e4e-4008-a5e1-fbf3ac916d9b.png)
+![image](https://user-images.githubusercontent.com/119642912/209572589-65c5e648-e37e-4369-95c8-d76e115b8a52.png)
 
 ## Subsystems
 |sl no|subsysytem|
 |-----|----------|
 |1|moving unit|
 |2|sorting unit|
-|3|indication|
+|3|releasing|
+|4|indication|
+
+# Interaction between subsytems
+
+|Subsystems|moving|sorting|releasing|indication|
+|----------|------|-------|---------|----------|
+|moving unit|-----|material|---|-----|
+|sorting unit|----|-----|spatial|-----|
+|releasing|-----|-----|------|data|
 
