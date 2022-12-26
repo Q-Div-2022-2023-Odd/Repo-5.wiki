@@ -46,7 +46,7 @@
 |3|releasing|
 |4|indication|
 
-# Interaction between subsytems
+# Interaction between subsystems
 
 |Subsystems|moving|sorting|releasing|indication|
 |----------|------|-------|---------|----------|
