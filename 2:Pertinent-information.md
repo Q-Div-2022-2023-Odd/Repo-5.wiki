@@ -17,17 +17,17 @@ The project that we are to do is nuts and bolts sorter. This is a machine that i
             
 # References
  
-1 . https://youtu.be/mnoKHHNhiiQ 
+[1] . https://youtu.be/mnoKHHNhiiQ 
 
   
-2 .https://youtu.be/PlOsgHEg4h8  
+[2] .https://youtu.be/PlOsgHEg4h8  
 
 
-3 .https://youtu.be/zzeh54VZvSw 
+[3] .https://youtu.be/zzeh54VZvSw 
 
  
-4 .https://www.instructables.com/Automatic-Screw-Sorter/  
+[4] .https://www.instructables.com/Automatic-Screw-Sorter/  
 
 
-5 .https://youtu.be/Jx78N6Wz-50  
+[5] .https://youtu.be/Jx78N6Wz-50  
 
