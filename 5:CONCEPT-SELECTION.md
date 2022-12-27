@@ -36,7 +36,8 @@
 ## Product architecture 
 
 # Function clustering 
-![image](https://user-images.githubusercontent.com/119642912/209572589-65c5e648-e37e-4369-95c8-d76e115b8a52.png)
+![image](https://user-images.githubusercontent.com/119642912/209609839-0b52b307-b376-4b1c-8ce6-f53fb11e333d.png)
+
 
 ## Subsystems
 |sl no|subsysytem|
