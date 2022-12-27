@@ -59,5 +59,6 @@
  Design a machine that separates nuts and bolts ,it should give indication after separation and separate the nuts and bolts of different sizes .It should display the number of nuts and bolts separated and have less breakdown.
 
 
+![image](https://user-images.githubusercontent.com/119642912/209675985-f0a87095-b7e3-4627-ab06-3a5956f5c1aa.png)
 
 
