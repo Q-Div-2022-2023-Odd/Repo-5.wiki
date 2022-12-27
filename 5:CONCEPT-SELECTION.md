@@ -48,9 +48,9 @@
 
 # Interaction between subsystems
 
-|Subsystems|moving|sorting|releasing|indication|
+|Subsystems|handling|moving and sorting|releasing|indication|
 |----------|------|-------|---------|----------|
-|moving unit|-----|material|---|-----|
-|sorting unit|----|-----|spatial|-----|
+|handling|-----|material|---|-----|
+|moving and sorting unit|----|-----|spatial|-----|
 |releasing|-----|-----|------|data|
 
