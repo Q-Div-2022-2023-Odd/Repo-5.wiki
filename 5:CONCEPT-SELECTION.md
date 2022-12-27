@@ -41,8 +41,8 @@
 ## Subsystems
 |sl no|subsysytem|
 |-----|----------|
-|1|moving unit|
-|2|sorting unit|
+|1|handling unit|
+|2|moving or sorting unit|
 |3|releasing|
 |4|indication|
 
