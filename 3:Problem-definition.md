@@ -5,7 +5,7 @@
 |-----|---------|-------|----------|---------|-----------|
 |1|what type of machine do u need|automatic|yes|--- |---- |     
 |2|should the machine be portable or not|portable|yes|---|---|  
-|3|what should be the weight of machine|6kg|---|---|yes|  
+|3|what should be the weight of machine|less than 6kg|---|---|yes|  
 |4|what should be the size of machine|2ft*2ft*2ft|--|---|yes|  
 |5|what should be the budget|4000rs|---|---|yes|  
 |6|what all do u need to sort|nuts and bolts|yes|----|----|  
