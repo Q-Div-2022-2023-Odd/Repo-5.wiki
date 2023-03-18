@@ -1,6 +1,6 @@
-## Need statement
+# NEED STATEMENT
   SC hardware industry needs an automatic nuts,bolts and drill bits sorter depending on dimension ,weight etc..
-## 3.1 Question and answer
+## 3.1 QUESTION AND ANSWERS
 |sl no|questions|answers|objectives|functions|constraints|
 |-----|---------|-------|----------|---------|-----------|
 |1|what type of machine do u need|automatic|yes|--- |---- |     
@@ -16,7 +16,9 @@
 |11|do u need any indication|Yes it should automatically stop after a beep|---|yes|----|  
 |12|do u need any display|display the number of nuts and bolts sorted|----|yes|----|  
 
-# 3.2 Identified clients objectives
+##  3.2 BASIC SURVEY AND REQUIREMENTS
+
+ ## 3.3 IDENTIFIED CLIENT'S OBJECTIVES
 
 |Sl no|objectives|
 |-----|----------|
@@ -25,12 +27,11 @@
 |3|light weight|
 |4|less power consumption|
 
-
-### Problem defintion 1.1
+### PROBLEM DEFINITION VERSION 1.1
 
  Design a nuts and bolts sorter that is automatic ,portable,light weight and consumes less power. 
 
-# 3.3 Identified constraints 
+## 3.4 IDENTIFY CONSTRAINTS 
 
 |sl no|constraints|
 |-----|-----------|
@@ -40,11 +41,11 @@
 |4|Time of preparation -3 weeks|
 |5|capacity -maximum 1 kg|
 
-### Problem defintion 1.2
+### PROBLEM DEFINITION VERSION 1.2
 
  Design a 2 cubic feet machine within budget of 4000 rs and that is supplied with dc motor .Time of preparation is 3 weeks and the minimum holding capacity of the machine is 1kg
 
-# 3.4 Identified functions 
+## 3.5 ESTABLISHING FUNCTIONS
 
 |sl no|Functions|
 |-----|---------|
@@ -54,7 +55,7 @@
 |4|separate nuts and bolts of different sizes|
 |5|less breakdown|
 
-### Problem definition 1.3
+### PROBLEM DEFINITION VERSION 1.3
 
  Design a machine that separates nuts and bolts ,it should give indication after separation and separate the nuts and bolts of different sizes .It should display the number of nuts and bolts separated and have less breakdown.
 
