@@ -1,4 +1,4 @@
-## LIST OF FUNCTIONS 
+# 4.1 ESTABLISHING FUNCTION
 |sl no|user perspective|designer perspective|
 |-----|----------------|-------------------|
 |1|nuts bolt drill sorter|hold the nuts|
@@ -11,12 +11,12 @@
 |8|-------------------|release the nuts|
 |9|---------------------|indicate the process of completion|
       
-##  FUNCTION TREE
+# 4.2 FUNCTION TREE
 
 
 ![WhatsApp Image 2022-12-22 at 10 01 40 PM](https://user-images.githubusercontent.com/119419153/209258387-e473ac34-270f-453d-8490-b589b01bb968.jpeg)
  
-## MORPHOLOGICAL CHART
+# 4.3 MORPHOLOGICAL CHART
 
 |sl no|Subfunctions|Means 1|Means 2|Means 3| 
 |-----|------------|-------|-------|-------|
@@ -27,8 +27,7 @@
 |5|separation of nuts and bolts|IR sensor|different sized holes in metal sheet|    
 |6|release the nuts through|rotating panel|through the holes|sliding plate|  
  
-
-## Generated concepts
+# 4.4 GENERATED CONCEPTS
 |Subfunctions|Concept 1|Concept 2|Concept 3|Concept 4|
 |------------|---------|---------|---------|---------|
 |movements of nuts and bolts|conveyer belt|metal sheets|metal sheets|pvp pipes|
@@ -38,31 +37,32 @@
 |separation of nuts and bolts|IR sensor|different sized holes|different sized holes|  
 |release the nuts through|rotatory panel|through holes|through holes|sliding plate|
 
-# Design 1
+## DESIGN 1:
 Sneha more
 
 
 ![image](https://user-images.githubusercontent.com/119642912/209570058-31d9f6b5-1828-4510-93d4-e9c411c7859f.png)
 
 
-# Design 2
+## DESIGN 2:
 Kavya shintri 
 
 
 ![image](https://user-images.githubusercontent.com/119642912/209570121-3d9acf3c-cb5d-4672-9c55-3f795858f023.png)
 
 
-# Design 3
+## DESIGN 3:
 K.Meghashree
 
 ![image](https://user-images.githubusercontent.com/119642912/209569757-154ec3bc-35d2-4a1f-b0ce-95bdfbaa0b0b.png)
 
 
-
-# Design 4
+## DESIGN 4:
 Sayed ahmad peer khadri
 
 ![image](https://user-images.githubusercontent.com/119642912/209569866-a08160d4-cd8d-4ed2-a7df-9749842f3ccf.png)
+
+## DESIGN 5:
 
 
 
