@@ -14,7 +14,7 @@
 |score(-)|-----|20|0|----|
 |total|-----|40|29|0|
 
-## Justification for scores given
+## 5.1 JUSTIFICATIONS FOR THE SCORES GIVEN
 
 |objectives|score alloted|justification for score alloted|
 |----------|-------------|-------------------------------|
@@ -27,15 +27,15 @@
 |less weight|7|maintaining the low weight of machine is important|
 |speed|9|as it is automatic machine speed will be high|
 
-##            SELECTED DESIGN
+## 5.2 SELECTED DESIGN
 
 
-![image](https://user-images.githubusercontent.com/119642912/209571540-85c7f444-0a29-4000-be12-f4a477393c1b.png)
+
+## 5.3 PRODUCT ARCHITECTURE
+
+## 5.4 FUNCTION CLUSTERING
 
 
-## Product architecture 
-
-# Function clustering 
 ![image](https://user-images.githubusercontent.com/119642912/209609839-0b52b307-b376-4b1c-8ce6-f53fb11e333d.png)
 
 
@@ -47,7 +47,7 @@
 |3|releasing|
 |4|indication|
 
-# Interaction between subsystems
+## 5.5 INTERACTION BETWEEN THE SUBSYSTEMS
 
 |Subsystems|handling|moving and sorting|releasing|indication|
 |----------|------|-------|---------|----------|
