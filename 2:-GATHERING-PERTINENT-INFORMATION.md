@@ -14,18 +14,18 @@ COMPONENTS USED:
 
    Nuts ,
    Bolts ,
-   conveyer belt,
-   Dc motor and servo motor,
-   Wood,
-   IR sensor,
-   Pulley ,
+   slider crank,
+   Dc motor ,
+   servo motor,
+   weighing machine,
+   funnel
+   
 
 
    MECHANISM:
 
 
-  When the nuts are poured into the machine ,they reach the sorting unit  through conveyer belt. One end of the conveyer belt is connected to the servo motor and IR sensor, which helps in the sensing of the nuts and bolts . It is also supported with the panel where we can change the settings . The nuts and bolts travel through the conveyer belt and reaches the sorting unit . This is detected by IR sensor and the nuts  get separated .The completion of sorting is indicated.
-
+  When the nuts are poured into the funnel,they fall on the weighing machine through the rotating disc with the help of servo motor and the weight sensor load cell in the weighing machine will detect the weight og nuts and bolts and display them ,the slider crack mechanism then works to push the nuts and bolts and hence separate them
 
             
  References
