@@ -29,6 +29,7 @@
 
 ## 5.2 SELECTED DESIGN
 
+![IMG_20230318_143637 (1)](https://user-images.githubusercontent.com/119642912/226153013-4e3e4735-abd5-4f13-bec0-fb248e89a87f.jpg)
 
 
 ## 5.3 PRODUCT ARCHITECTURE
@@ -45,7 +46,6 @@
 |1|handling unit|
 |2|moving or sorting unit|
 |3|releasing|
-|4|indication|
 
 ## 5.5 INTERACTION BETWEEN THE SUBSYSTEMS
 
