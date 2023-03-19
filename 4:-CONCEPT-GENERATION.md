@@ -9,7 +9,6 @@
 |6|------------------|indicate the power supply|
 |7|-------------------|move the nuts to withdrawal|
 |8|-------------------|release the nuts|
-|9|---------------------|indicate the process of completion|
       
 # 4.2 FUNCTION TREE
 
